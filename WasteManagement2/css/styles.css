@@ -1,0 +1,85 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY & PAGE BACKGROUND ===== */
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a8edea, #fed6e3); /* New gradient background */
+}
+
+/* ===== FORM PAGE CONTAINER ===== */
+.form-page, .index-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* ===== FORM CONTAINER ===== */
+.form-container, .container {
+    background: #ffffff;
+    padding: 40px 50px;
+    width: 400px;
+    max-width: 90%;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover, .container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* ===== HEADINGS ===== */
+.form-container h2, .container h1 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #333;
+}
+
+/* ===== INPUT FIELDS ===== */
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* ===== BUTTONS ===== */
+.form-container button, .nav-links a {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+
+/* ===== BUTTON COLORS ===== */
+.user-register button, .register { background: #2ecc71; }
+.user-login button, .login { background: #3498db; }
+.adminLogin button, .adminLogin { background: #e74c3c; }
+
+/* Hover Effects */
+.user-register button:hover, .register:hover { background: #27ae60; }
+.user-login button:hover, .login:hover { background: #2980b9; }
+.adminLogin button:hover, .adminLogin:hover { background: #c0392b; }
